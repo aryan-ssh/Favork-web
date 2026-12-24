@@ -62,7 +62,7 @@ Clients struggle with:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/pixel-Neko/Favork-web.git
+git clone https://github.com/aryan-ssh/Favork-web.git
 cd Favork-web
 2️⃣ Install Dependencies
 bash
